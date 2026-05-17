@@ -33,17 +33,72 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
       debugLogDiagnostics: true,
       refreshListenable: appStateNotifier,
       navigatorKey: appNavigatorKey,
-      errorBuilder: (context, state) => HomePageWidget(),
+      errorBuilder: (context, state) => LoginPageWidget(),
       routes: [
         FFRoute(
           name: '_initialize',
           path: '/',
-          builder: (context, _) => HomePageWidget(),
+          builder: (context, _) => LoginPageWidget(),
         ),
         FFRoute(
-          name: HomePageWidget.routeName,
-          path: HomePageWidget.routePath,
-          builder: (context, params) => HomePageWidget(),
+          name: LoginPageWidget.routeName,
+          path: LoginPageWidget.routePath,
+          builder: (context, params) => LoginPageWidget(),
+        ),
+        FFRoute(
+          name: MisMascotasPageWidget.routeName,
+          path: MisMascotasPageWidget.routePath,
+          builder: (context, params) => MisMascotasPageWidget(),
+        ),
+        FFRoute(
+          name: EventosPageWidget.routeName,
+          path: EventosPageWidget.routePath,
+          builder: (context, params) => EventosPageWidget(),
+        ),
+        FFRoute(
+          name: PerfilPageWidget.routeName,
+          path: PerfilPageWidget.routePath,
+          builder: (context, params) => PerfilPageWidget(),
+        ),
+        FFRoute(
+          name: DetalleMascotaPageWidget.routeName,
+          path: DetalleMascotaPageWidget.routePath,
+          builder: (context, params) => DetalleMascotaPageWidget(),
+        ),
+        FFRoute(
+          name: CrearEventoPageWidget.routeName,
+          path: CrearEventoPageWidget.routePath,
+          builder: (context, params) => CrearEventoPageWidget(),
+        ),
+        FFRoute(
+          name: EditarPerfilPageWidget.routeName,
+          path: EditarPerfilPageWidget.routePath,
+          builder: (context, params) => EditarPerfilPageWidget(),
+        ),
+        FFRoute(
+          name: PasaporteSaludPageWidget.routeName,
+          path: PasaporteSaludPageWidget.routePath,
+          builder: (context, params) => PasaporteSaludPageWidget(),
+        ),
+        FFRoute(
+          name: HistorialMedicoPageWidget.routeName,
+          path: HistorialMedicoPageWidget.routePath,
+          builder: (context, params) => HistorialMedicoPageWidget(),
+        ),
+        FFRoute(
+          name: NotificacionesPageWidget.routeName,
+          path: NotificacionesPageWidget.routePath,
+          builder: (context, params) => NotificacionesPageWidget(),
+        ),
+        FFRoute(
+          name: StatsPageWidget.routeName,
+          path: StatsPageWidget.routePath,
+          builder: (context, params) => StatsPageWidget(),
+        ),
+        FFRoute(
+          name: MapaVetsPageWidget.routeName,
+          path: MapaVetsPageWidget.routePath,
+          builder: (context, params) => MapaVetsPageWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );

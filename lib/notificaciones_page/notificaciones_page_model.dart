@@ -1,8 +1,9 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'home_page_widget.dart' show HomePageWidget;
+import 'notificaciones_page_widget.dart' show NotificacionesPageWidget;
 import 'package:flutter/material.dart';
 
-class HomePageModel extends FlutterFlowModel<HomePageWidget> {
+class NotificacionesPageModel
+    extends FlutterFlowModel<NotificacionesPageWidget> {
   @override
   void initState(BuildContext context) {}
 
